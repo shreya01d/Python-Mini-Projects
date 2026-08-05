@@ -27,22 +27,4 @@ help to test real understanding of core concepts.
 
 ## About
 Part of my self-taught backend development journey using Boot.dev.  
-Started from zero Python knowledge in June 2026.# Python Mini Projects
-
-A collection of beginner Python projects built while learning 
-backend development through Boot.dev.
-
-## Projects
--Calculator basic 2 digits
--Contact book
--Factorial calculator
--Fibonacci sequence calculator
--Grade calculator
--Mad-libs converter
--Number guessing game
--Temperature converter(celsius-fahrenheit)
--Unit converter
--Word Frequency counter
-
-## About
-Self-taught backend development journey — started June 2026.
+Started from zero Python knowledge in June 2026.
